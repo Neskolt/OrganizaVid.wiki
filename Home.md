@@ -33,6 +33,10 @@ E.	INTERFAZ AMIGABLE PARA EL USUARIO.
 ![](https://github.com/Neskolt/LeoCraft.github.io/blob/main/OrganizaVidUI.png)
 
 
+# Diagrama Casos de uso
+
+![](https://github.com/Neskolt/LeoCraft.github.io/blob/main/diagrama%20de%20caso%20de%20uso%20organizavid.drawio.png)
+
 ### Información técnica 
 
 - Versiones de Android soportadas: Desde Android 10 hasta Android 14.
